@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "保标·人力外包招采天眼"
+display_name_en: "Human Outsourcing Procurement Radar"
+short_description: "检索劳务派遣、人事代理、招聘和人员外包采购线索"
+description: "发现人力资源外包、劳务派遣、招聘、人事代理及岗位/人员服务采购线索。默认全国近30天只查接口第1页、每页10条；先快速筛选，按需核验公告；分析默认近6个月且最多5页有限样本。"
+default_prompt: "使用 $human-outsourcing-procurement-radar 检索人力外包采购线索，默认全国近30天查看接口第1页、每页10条，并按采购文件区分派遣、招聘、人事事务和人员外包服务。"
+examples_zh:
+  - "查全国近30天人力资源外包和劳务派遣采购，先看第1页。"
+  - "找浙江招聘、人事代理和岗位外包项目，提取服务范围与资格要求。"
+  - "分析近6个月人力外包招采的地区和服务类型，说明样本范围。"
+examples_en:
+  - "Find nationwide HR outsourcing and labor-dispatch procurements from the past 30 days, starting with page one."
+  - "Search for recruitment, personnel-administration, and staffing-outsourcing projects in Zhejiang, extracting scope and stated qualifications."
+  - "Analyze six months of HR outsourcing procurement by region and service type, and disclose sample coverage."
+interface:
+  display_name: "保标·人力外包招采天眼"
+  short_description: "检索劳务派遣、人事代理、招聘和人员外包采购线索"
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: "使用 $human-outsourcing-procurement-radar 检索人力外包招采线索。"
